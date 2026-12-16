@@ -1,11 +1,60 @@
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./alpine-still.svg"><img src="./alpine.svg" width="100%" alt="tyccnl · Gucciy69 — A steam train crosses a lakeside viaduct in the Alps"></picture></p>
+<div align="center">
 
-<p align="center"><a href="#contribution-history"><img width="32.4%" src="./ticket-activity.svg" alt="Activity"></a> <a href="https://github.com/Gucciy69?tab=stars"><img width="32.4%" src="./ticket-stars.svg" alt="Stars"></a> <a href="https://github.com/Gucciy69?tab=following"><img width="32.4%" src="./ticket-following.svg" alt="Following"></a></p>
+![header](https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/header.svg)
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Gucciy69&locale=en&hide_border=true&background=1E2C35&stroke=47606B&ring=D79B68&fire=E7A16A&currStreakNum=FCEACC&sideNums=FCEACC&currStreakLabel=E4B686&sideLabels=E0E2D8&dates=AFBFC0&border_radius=14&card_width=586&card_height=194&date_format=M%20j%5B%2C%20Y%5D"><img width="100%" src="https://streak-stats.demolab.com?user=Gucciy69&locale=en&hide_border=true&background=F4EFDF&stroke=C7C8AF&ring=A1482F&fire=A1482F&currStreakNum=183F3D&sideNums=183F3D&currStreakLabel=99422B&sideLabels=284F4C&dates=5B6254&border_radius=14&card_width=586&card_height=194&date_format=M%20j%5B%2C%20Y%5D" alt="Total contributions, current streak, and longest streak"></picture></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/trophies-dark.svg?v=1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/trophies-light.svg?v=1">
+  <img alt="trophies" src="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/trophies-light.svg?v=1">
+</picture>
 
-### Contribution history
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=6F8FF7&center=true&vCenter=true&width=600&lines=Hello%2C+I%27m+tyccnl;Welcome+to+my+GitHub;Always+building+something)](https://git.io/typing-svg)
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/c07a4c/Gucciy69"><img width="100%" src="https://ghchart.rshah.org/36594c/Gucciy69" alt="Contributions over the past twelve months"></picture></p>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Gucciy69&hide_rank=true&hide_title=true&locale=en&show_icons=true&hide_border=true&bg_color=1E2C35&title_color=FCEACC&icon_color=E7A16A&text_color=E0E2D8&card_width=400&disable_animations=true&border_radius=14"><img width="88%" src="https://github-readme-stats.vercel.app/api?username=Gucciy69&hide_rank=true&hide_title=true&locale=en&show_icons=true&hide_border=true&bg_color=F4EFDF&title_color=183F3D&icon_color=A1482F&text_color=284F4C&card_width=400&disable_animations=true&border_radius=14" alt="Public commits, pull requests, issues, and stars"></picture></p>
-<p align="center"><a href="https://github.com/Gucciy69?tab=followers">Followers</a> · <a href="https://github.com/Gucciy69?tab=overview&amp;from=2024-01-01&amp;to=2024-12-31">2024</a> · <a href="https://github.com/Gucciy69?tab=overview&amp;from=2025-01-01&amp;to=2025-12-31">2025</a> · <a href="https://github.com/Gucciy69?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31">2026</a></p>
+![Profile Views](https://komarev.com/ghpvc/?username=Gucciy69&label=Profile%20Views&color=6f8ff7&style=flat)
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gucciy69/Gucciy69/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gucciy69/Gucciy69/output/github-contribution-grid-snake.svg">
+  <img alt="snake animation" src="https://raw.githubusercontent.com/Gucciy69/Gucciy69/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
+
+## GitHub Stats
+
+<div align="center">
+
+<img height="165" alt="GitHub stats" src="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/stats.svg?v=1">
+&nbsp;
+<img height="165" alt="top languages" src="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/top-langs.svg?v=1">
+
+![streak](https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/streak.svg?v=1)
+
+</div>
+
+<br>
+
+## Contribution City
+
+<div align="center">
+
+[![contribution city](https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/profile-3d-contrib/profile-night-view.svg)](https://honzaap.github.io/GithubCity/?name=Gucciy69)
+
+<sub>3D SVG: <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a> / interactive city: <a href="https://github.com/honzaap/GithubCity">honzaap/GithubCity</a></sub>
+
+</div>
+
+<br>
+
+<div align="center">
+
+![footer](https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/footer.svg)
+
+<sub>Thanks for visiting! · <a href="https://github.com/uzuchan/github-profile-starter">Profile template by uzuchan</a></sub>
+
+</div>
+
