@@ -3,9 +3,9 @@
 ![header](https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/header.svg)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/trophies-dark.svg?v=1797441942">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/trophies-light.svg?v=1797441942">
-  <img alt="trophies" src="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/trophies-light.svg?v=1797441942">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/trophies-dark.svg?v=1797545835">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/trophies-light.svg?v=1797545835">
+  <img alt="trophies" src="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/trophies-light.svg?v=1797545835">
 </picture>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=6F8FF7&center=true&vCenter=true&width=600&lines=Hello%2C+I%27m+tyccnl;Welcome+to+my+GitHub;Always+building+something)](https://git.io/typing-svg)
@@ -28,11 +28,11 @@
 
 <div align="center">
 
-<img height="165" alt="GitHub stats" src="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/stats.svg?v=1797441942">
+<img height="165" alt="GitHub stats" src="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/stats.svg?v=1797545835">
 &nbsp;
-<img height="165" alt="top languages" src="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/top-langs.svg?v=1797441942">
+<img height="165" alt="top languages" src="https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/top-langs.svg?v=1797545835">
 
-![streak](https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/streak.svg?v=1797441942)
+![streak](https://raw.githubusercontent.com/Gucciy69/Gucciy69/main/assets/streak.svg?v=1797545835)
 
 </div>
 
