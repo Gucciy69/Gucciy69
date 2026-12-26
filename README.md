@@ -32,13 +32,6 @@
   <img src="https://img.shields.io/badge/Shell-0d1117?style=for-the-badge&logo=gnubash&logoColor=E6EDF3" alt="Shell" />
 </p>
 
-### `$ ls -la ~/selected-work`
-
-| Repository | Description | Focus |
-| :--- | :--- | :--- |
-| [**`obsidian-prism-native-theme`**](https://github.com/Gucciy69/obsidian-prism-native-theme) | Pure-native Google Antigravity UI theme plugin inspired by Obsidian Prism — 4 paired Dark/Light themes, WCAG AA syntax palettes & animated optical SVG wallpapers. | `UI Theme` `SVG` `Design` |
-| [**`orca-neon-oled-theme`**](https://github.com/Gucciy69/orca-neon-oled-theme) | Deep OLED dark Orca theme featuring warm amber-gold inline code, mist-lavender reasoning accents, and multi-agent `SOUL.md` templates. | `OLED Dark` `Agents` |
-
 ---
 
 <div align="center">
