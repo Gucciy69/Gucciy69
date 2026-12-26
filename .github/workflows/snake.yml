@@ -3,15 +3,9 @@
 name: Generate Snake Animation
 
 on:
-  # 1日1回（毎日0:00 UTC）自動で再生成する。草が増えても表示が最新に保たれる
-  schedule:
-    - cron: "0 0 * * *"
-  # Actions タブの画面から手動で実行できるようにする（初回はこれで動かす）
+  # schedule:
+  #   - cron: "0 0 * * *"
   workflow_dispatch:
-  # main ブランチへ push されたタイミングでも再生成する
-  push:
-    branches:
-      - main
 
 # output ブランチへコミット（公開）するために書き込み権限を明示する
 permissions:
