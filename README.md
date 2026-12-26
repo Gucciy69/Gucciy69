@@ -2,53 +2,6 @@
   <img src="./assets/terminal-banner.svg" alt="tyccnl (@Gucciy69) — Code Mode Terminal" width="100%" />
 </div>
 
-### `$ whoami`
-
-```ts
-interface Developer {
-  readonly handle: string;
-  readonly alias: string;
-  readonly focus: string[];
-  readonly stack: {
-    languages: string[];
-    styling: string[];
-    tooling: string[];
-  };
-  readonly craft: {
-    themes: string[];
-    principles: string[];
-  };
-  readonly current: string;
-}
-
-const tyccnl: Developer = {
-  handle: "Gucciy69",
-  alias: "tyccnl",
-  focus: [
-    "UI / Theme Engineering",
-    "AI Agent Workflows",
-    "Developer Tooling & Automation",
-  ],
-  stack: {
-    languages: ["Python", "TypeScript", "JavaScript", "Lua"],
-    styling: ["CSS3", "SVG", "Design Tokens", "WCAG AA Palettes"],
-    tooling: ["Multi-Agent Orchestration", "CLI Scripting", "GitHub Actions"],
-  },
-  craft: {
-    themes: [
-      "obsidian-prism-native-theme",
-      "orca-neon-oled-theme",
-    ],
-    principles: [
-      "High contrast, zero visual noise",
-      "Native-first craftsmanship",
-      "Automate the repetitive",
-    ],
-  },
-  current: "Refining OLED / prism dark themes & multi-agent dev environments.",
-};
-```
-
 ### `$ ls ./tech-stack`
 
 **Languages**
