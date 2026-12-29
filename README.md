@@ -45,9 +45,3 @@
   <img src="https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Shell_/_PowerShell-0d1117?style=for-the-badge&logo=gnubash&logoColor=E6EDF3" alt="Shell / PowerShell" />
 </p>
-
----
-
-<div align="center">
-  <sub><code>$ exit 0</code> &nbsp;·&nbsp; Clean aesthetics, low-latency code, purposeful tooling.</sub>
-</div>
