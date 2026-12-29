@@ -91,11 +91,11 @@
     <!-- Neofetch-style key-value lines (exact x-alignment) -->
     <text x="0" y="83" class="mono key">focus</text>
     <text x="88" y="83" class="mono colon">:</text>
-    <text x="104" y="83" class="mono val">UI Theme Craft · AI Agent Workflows · Tooling</text>
+    <text x="104" y="83" class="mono val">DX12 Graphics · Game Preservation &amp; RE · UI Theme Craft</text>
 
     <text x="0" y="106" class="mono key">languages</text>
     <text x="88" y="106" class="mono colon">:</text>
-    <text x="104" y="106" class="mono val">Python · TypeScript · JavaScript · Lua</text>
+    <text x="104" y="106" class="mono val">C++ · HLSL · Python · Lua · Java/Smali · JS/TS</text>
 
     <text x="0" y="129" class="mono key">aesthetic</text>
     <text x="88" y="129" class="mono colon">:</text>
@@ -103,7 +103,7 @@
 
     <text x="0" y="152" class="mono key">status</text>
     <text x="88" y="152" class="mono colon">:</text>
-    <text x="104" y="152" class="mono val">Building clean interfaces &amp; autonomous dev setups</text>
+    <text x="104" y="152" class="mono val">Low-latency shaders, offline game remakes &amp; OLED themes</text>
 
     <!-- Active prompt with blinking cursor -->
     <text x="0" y="177" class="mono">
