@@ -2,15 +2,6 @@
   <img src="./assets/terminal-banner.svg" alt="tyccnl (@Gucciy69) — Code Mode Terminal" width="100%" />
 </div>
 
-### `$ ls ./projects`
-
-| Project | Highlights | Stack |
-| :--- | :--- | :--- |
-| [**FrameWarp-WWM**](https://github.com/Gucciy69/FrameWarp-WWM) | Standalone NVIDIA Reflex 2 Frame Warp (`dxgi.dll`) for *Where Winds Meet*, with HLSL compute shaders & XeSS-FG 4X compatibility | `C++` `HLSL` `DX12` `CMake` |
-| [**obsidian-prism-native-theme**](https://github.com/Gucciy69/obsidian-prism-native-theme) | Native Google Antigravity UI theme plugin — 4 paired Dark/Light themes, WCAG AA palettes & animated optical SVG wallpapers | `CSS` `SVG` `Design Tokens` |
-| [**orca-neon-oled-theme**](https://github.com/Gucciy69/orca-neon-oled-theme) | Deep OLED Dark Orca & editor theme with warm amber-gold accents, bundled Google Sans Code & multi-agent `SOUL.md` templates | `OLED Theme` `AI Agents` |
-| **Offline Game Preservation** *(Private)* | Standalone offline remakes for discontinued mobile titles — ARM64 IL2CPP & xLua hooks, embedded Python servers, Frida/mitmproxy & APK build toolchains | `Lua` `Python` `Unity/IL2CPP` `Frida` |
-
 ### `$ ls ./tech-stack`
 
 **Languages**
